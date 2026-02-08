@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="API/API.csproj" DisplayName="Api" />
+  <Project Path="OrderTest/OrderTest.csproj" Id="ce656cf4-0047-496a-af37-e5c76c9f84a3" />
+</Solution>
